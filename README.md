@@ -1,4 +1,4 @@
-# WonderRepo (WonderShare repository)
+# WhirlyOS
 
 > A repository with this same name is hosted in https://build.opensuse.org/project/show/home:hiro_hamada:WhirlyOSLinux. It was an attempt to create WhirlyOS with openSuse before using Debian.
 
