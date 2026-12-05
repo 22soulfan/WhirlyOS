@@ -271,10 +271,10 @@ RustGlade will have its own repository since it is not based on Debian, but Pop!
 
    Octopus11 is a customized Windows 11 inspired by the DreamWorks movie Ruby Gillman, Teenage Kraken (2023) and serves as an inspired DreamWorks Windows 11. There are two ISOs, one that is Windows 11 and the other based on Windows 11 with Tiny11Builder used to create the Tiny11.iso to create the base for Octopus11 and customized with NTLite.
 
-- **OpenMyriad** (a fork of reactOS, modernized and compatible with Windows 11 stuff)
-  Link: coming soon on around 2035
+- **OpenMyriad** (a fork of LiberNT)
+  Link: coming soon on around early 2027
 
-  OpenMyriad is a WhirlyOS alternative and inspired by Soul(2020). Users can choose during installation a minimal install or a full install. Also an alternative to Tiny11 and Windows 11.
+  OpenMyriad is a WhirlyOS alternative and inspired by Soul(2020).  Also an alternative to Tiny11 by NTDEV and Windows 11. It includes minimal AI integration for just security, no bloatware and tememetry, and has safe programmed AI chatbots (applies only to full ISOs.)
 
 ## Attempts on WhirlyOS
 
